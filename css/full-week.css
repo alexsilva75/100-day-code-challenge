@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(233, 215, 207);
+    text-align: center;
+    color: rgb(83, 75, 75);
+}
+
+h1{
+    font-family:"Oswald", sans-serif;
+   
+}
+
+a{
+    text-decoration: none;
+    color: rgb(120, 63, 63);
+}
+
+a:hover{
+    text-decoration: underline;
+}
